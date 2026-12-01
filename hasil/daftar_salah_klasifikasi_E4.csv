@@ -1,0 +1,8 @@
+berkas,label_asli,prediksi,seg_valid
+data/Anthracnose/IMG-20231104-WA0266.jpg,Anthracnose,Healthy,1
+data/Healthy/IMG_20221102_102847.jpg,Healthy,Veinal_Mottle_Virus,1
+data/Healthy/IMG-20231105-WA0857.jpg,Healthy,Anthracnose,1
+data/Anthracnose/IMG-20231104-WA0126.jpg,Anthracnose,Healthy,0
+data/Healthy/IMG-20231105-WA0867.jpg,Healthy,Anthracnose,1
+data/Healthy/IMG_20221102_102954.jpg,Healthy,Anthracnose,1
+data/Anthracnose/KakaoTalk_20220925_181802067_22_jpg.rf.6933e28fc2c761ea53260cafb1b4706f.jpg,Anthracnose,Veinal_Mottle_Virus,1
